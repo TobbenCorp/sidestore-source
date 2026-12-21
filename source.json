@@ -1,0 +1,20 @@
+{
+  "name": "TobbenCorp",
+  "identifier": "site.tobben.source",
+  "subtitle": "Apps de TobbenCorp",
+  "sourceURL": "https://raw.githubusercontent.com/TobbenCorp/sidestore-source/main/source.json",
+  "iconURL": "https://raw.githubusercontent.com/TobbenCorp/sidestore-source/main/lumo-icon.png",
+  "apps": [
+    {
+      "name": "Lumo",
+      "bundleIdentifier": "site.tobben.lumo",
+      "developerName": "TobbenCorp",
+      "subtitle": "Comparte fotos con tus amigos",
+      "localizedDescription": "Lumo: comparte fotos con tus amigos, con moderación humana y justa.",
+      "iconURL": "https://raw.githubusercontent.com/TobbenCorp/sidestore-source/main/lumo-icon.png",
+      "tintColor": "#7C3AED",
+      "versions": []
+    }
+  ],
+  "news": []
+}
