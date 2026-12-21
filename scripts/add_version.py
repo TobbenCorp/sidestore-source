@@ -10,7 +10,7 @@ app["versions"].insert(0, {
     "version": version,
     "buildVersion": build,
     "date": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-    "localizedDescription": f"Versión {version} ({build})",
+    "localizedDescription": f"Version {version} ({build})",
     "downloadURL": url,
     "size": int(size),
     "minOSVersion": min_os,
