@@ -15,6 +15,15 @@
       "tintColor": "#7C3AED",
       "versions": [
         {
+          "version": "1.5.35",
+          "buildVersion": "52",
+          "date": "2026-12-23T18:24:30Z",
+          "localizedDescription": "Version 1.5.35 (52)",
+          "downloadURL": "https://github.com/TobbenCorp/sidestore-source/releases/download/lumo-v1.5.35-52/lumo-1.5.35-52.ipa",
+          "size": 21404197,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.5.33",
           "buildVersion": "50",
           "date": "2026-12-23T17:30:30Z",
