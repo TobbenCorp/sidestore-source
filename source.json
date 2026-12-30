@@ -15,6 +15,15 @@
       "tintColor": "#7C3AED",
       "versions": [
         {
+          "version": "2.3.17",
+          "buildVersion": "100",
+          "date": "2026-12-30T11:45:24Z",
+          "localizedDescription": "Version 2.3.17 (100)",
+          "downloadURL": "https://github.com/TobbenCorp/sidestore-source/releases/download/lumo-v2.3.17-100/lumo-2.3.17-100.ipa",
+          "size": 36312734,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.3.16",
           "buildVersion": "99",
           "date": "2026-12-30T11:18:54Z",
